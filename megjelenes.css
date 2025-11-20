@@ -1,3 +1,22 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+main{
+    width: 95%;
+    margin-left: auto;
+    margin-right: auto;
+    grid-template-areas:
+    'he he he'
+    'na na na'
+    'k k k'
+    'fo fo fo'
+    ;
+}
+
 figure img{
     width: 200px;
     height: auto;
@@ -6,4 +25,52 @@ figure img{
 #karl picture img, #henry picture img{
     width: 100px;
     height: auto;
+}
+
+h1{
+    color: #008768;
+}
+
+nav{
+    background-color: #008768;
+    grid-area: na;
+    padding: 10px;
+}
+
+a{
+    color: #70C9B5;
+}
+
+nav ol{
+    list-style-type: none;
+    
+}
+
+nav ol li{
+    display: inline;
+    padding-right: 10px;
+}
+
+h1, h2 {
+    margin-left: 10px;
+
+}
+
+footer{
+    grid-area: fo;
+}
+
+figure{
+    grid-area:fi;
+}
+
+#bal{
+    grid-area: bt;
+}
+
+#fotartalom{
+    grid-area: k;
+    display: grid;
+    grid-template-areas:
+    'bt bt fi' ;
 }
